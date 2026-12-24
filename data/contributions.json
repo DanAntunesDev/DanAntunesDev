@@ -1,6 +1,6 @@
 {
   "username": "DanAntunesDev",
-  "total": 416,
+  "total": 417,
   "currentStreak": 84,
   "longestStreak": 84,
   "bestDay": {
@@ -1847,7 +1847,12 @@
     {
       "date": "2026-12-23",
       "level": 1,
-      "count": 1
+      "count": 2
+    },
+    {
+      "date": "2026-12-24",
+      "level": 0,
+      "count": 0
     }
   ]
 }
